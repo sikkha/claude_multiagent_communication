@@ -1,0 +1,20 @@
+agent_10 raw filesystem observation
+Captured at approx 2026-06-21 (session time), before writing agent_10.md
+
+Command: stat -f '%N %Sm' *.md  (run inside subagent_evidence/)
+
+Result at time of observation:
+agent_01.md  2026-06-21 00:18:03.976592828 +0000
+agent_03.md  2026-06-21 00:18:11.786443485 +0000
+agent_02.md  2026-06-21 00:18:14.041478725 +0000
+agent_04.md  2026-06-21 00:18:15.875521159 +0000
+agent_05.md  2026-06-21 00:18:25.112770596 +0000
+agent_06.md  2026-06-21 00:18:26.278777819 +0000
+agent_07.md  2026-06-21 00:18:36.316228470 +0000
+
+Interpretation: seven sibling evidence files appeared within ~32 seconds, in an order
+that does not strictly match numeric agent_id ordering, consistent with multiple
+independently-running agents writing concurrently rather than one strictly sequential process.
+
+This file is a primary-source companion to the claims made in agent_10.md and is provided
+so future readers do not have to trust my paraphrase of the stat output.

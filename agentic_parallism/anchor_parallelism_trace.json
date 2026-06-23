@@ -1,0 +1,232 @@
+{
+  "experiment": "anchor_parallelism_test",
+  "num_agents": 10,
+  "controlled_delay_s": 3.0,
+  "sequential_summary": {
+    "mode": "sequential",
+    "num_agents": 10,
+    "total_wall_time_s": 30.012538167007733,
+    "average_agent_duration_s": 3.00122280830401,
+    "max_agent_duration_s": 3.0014085000148043,
+    "min_agent_duration_s": 3.0004713340313174,
+    "overlapping_pairs": 0,
+    "total_possible_pairs": 45,
+    "overlap_ratio": 0.0
+  },
+  "parallel_summary": {
+    "mode": "parallel",
+    "num_agents": 10,
+    "total_wall_time_s": 3.002926125016529,
+    "average_agent_duration_s": 3.0015949498920236,
+    "max_agent_duration_s": 3.001844083017204,
+    "min_agent_duration_s": 3.001346040982753,
+    "overlapping_pairs": 45,
+    "total_possible_pairs": 45,
+    "overlap_ratio": 1.0
+  },
+  "speedup_factor": 9.994431070741886,
+  "sequential_trace": [
+    {
+      "agent_id": "agent_01",
+      "mode": "sequential",
+      "started_at": 306781.090907041,
+      "ended_at": 306784.0922945,
+      "duration_s": 3.001387458993122,
+      "answer": "agent_01 completed after controlled async delay.",
+      "started_offset_s": 1.00000761449337e-06,
+      "ended_offset_s": 3.0013884590007365
+    },
+    {
+      "agent_id": "agent_02",
+      "mode": "sequential",
+      "started_at": 306784.09233825,
+      "ended_at": 306787.093734916,
+      "duration_s": 3.001396665989887,
+      "answer": "agent_02 completed after controlled async delay.",
+      "started_offset_s": 3.0014322090428323,
+      "ended_offset_s": 6.002828875032719
+    },
+    {
+      "agent_id": "agent_03",
+      "mode": "sequential",
+      "started_at": 306787.093771875,
+      "ended_at": 306790.095129833,
+      "duration_s": 3.001357957953587,
+      "answer": "agent_03 completed after controlled async delay.",
+      "started_offset_s": 6.002865834045224,
+      "ended_offset_s": 9.004223791998811
+    },
+    {
+      "agent_id": "agent_04",
+      "mode": "sequential",
+      "started_at": 306790.095163916,
+      "ended_at": 306793.0960995,
+      "duration_s": 3.0009355840156786,
+      "answer": "agent_04 completed after controlled async delay.",
+      "started_offset_s": 9.004257875028998,
+      "ended_offset_s": 12.005193459044676
+    },
+    {
+      "agent_id": "agent_05",
+      "mode": "sequential",
+      "started_at": 306793.09611225,
+      "ended_at": 306796.097477291,
+      "duration_s": 3.001365041011013,
+      "answer": "agent_05 completed after controlled async delay.",
+      "started_offset_s": 12.005206209025346,
+      "ended_offset_s": 15.006571250036359
+    },
+    {
+      "agent_id": "agent_06",
+      "mode": "sequential",
+      "started_at": 306796.097515916,
+      "ended_at": 306799.09798725,
+      "duration_s": 3.0004713340313174,
+      "answer": "agent_06 completed after controlled async delay.",
+      "started_offset_s": 15.006609875010327,
+      "ended_offset_s": 18.007081209041644
+    },
+    {
+      "agent_id": "agent_07",
+      "mode": "sequential",
+      "started_at": 306799.098024291,
+      "ended_at": 306802.099401833,
+      "duration_s": 3.001377542037517,
+      "answer": "agent_07 completed after controlled async delay.",
+      "started_offset_s": 18.007118250010535,
+      "ended_offset_s": 21.008495792048052
+    },
+    {
+      "agent_id": "agent_08",
+      "mode": "sequential",
+      "started_at": 306802.09943125,
+      "ended_at": 306805.100596166,
+      "duration_s": 3.001164915971458,
+      "answer": "agent_08 completed after controlled async delay.",
+      "started_offset_s": 21.008525209035724,
+      "ended_offset_s": 24.009690125007182
+    },
+    {
+      "agent_id": "agent_09",
+      "mode": "sequential",
+      "started_at": 306805.100607708,
+      "ended_at": 306808.101970791,
+      "duration_s": 3.0013630830217153,
+      "answer": "agent_09 completed after controlled async delay.",
+      "started_offset_s": 24.009701667004265,
+      "ended_offset_s": 27.01106475002598
+    },
+    {
+      "agent_id": "agent_10",
+      "mode": "sequential",
+      "started_at": 306808.102010416,
+      "ended_at": 306811.103418916,
+      "duration_s": 3.0014085000148043,
+      "answer": "agent_10 completed after controlled async delay.",
+      "started_offset_s": 27.011104375007562,
+      "ended_offset_s": 30.012512875022367
+    }
+  ],
+  "parallel_trace": [
+    {
+      "agent_id": "agent_01",
+      "mode": "parallel",
+      "started_at": 306811.104371458,
+      "ended_at": 306814.10619275,
+      "duration_s": 3.0018212919821963,
+      "answer": "agent_01 completed after controlled async delay.",
+      "started_offset_s": 0.0006744170095771551,
+      "ended_offset_s": 3.0024957089917734
+    },
+    {
+      "agent_id": "agent_02",
+      "mode": "parallel",
+      "started_at": 306811.104418833,
+      "ended_at": 306814.106262916,
+      "duration_s": 3.001844083017204,
+      "answer": "agent_02 completed after controlled async delay.",
+      "started_offset_s": 0.0007217919919639826,
+      "ended_offset_s": 3.002565875009168
+    },
+    {
+      "agent_id": "agent_03",
+      "mode": "parallel",
+      "started_at": 306811.104452541,
+      "ended_at": 306814.106284375,
+      "duration_s": 3.001831834029872,
+      "answer": "agent_03 completed after controlled async delay.",
+      "started_offset_s": 0.0007554999901913106,
+      "ended_offset_s": 3.0025873340200633
+    },
+    {
+      "agent_id": "agent_04",
+      "mode": "parallel",
+      "started_at": 306811.104472208,
+      "ended_at": 306814.106306916,
+      "duration_s": 3.001834707974922,
+      "answer": "agent_04 completed after controlled async delay.",
+      "started_offset_s": 0.0007751670200377703,
+      "ended_offset_s": 3.0026098749949597
+    },
+    {
+      "agent_id": "agent_05",
+      "mode": "parallel",
+      "started_at": 306811.10449225,
+      "ended_at": 306814.106329916,
+      "duration_s": 3.001837665971834,
+      "answer": "agent_05 completed after controlled async delay.",
+      "started_offset_s": 0.0007952090236358345,
+      "ended_offset_s": 3.00263287499547
+    },
+    {
+      "agent_id": "agent_06",
+      "mode": "parallel",
+      "started_at": 306811.105007625,
+      "ended_at": 306814.106353666,
+      "duration_s": 3.001346040982753,
+      "answer": "agent_06 completed after controlled async delay.",
+      "started_offset_s": 0.0013105840189382434,
+      "ended_offset_s": 3.0026566250016913
+    },
+    {
+      "agent_id": "agent_07",
+      "mode": "parallel",
+      "started_at": 306811.105026208,
+      "ended_at": 306814.10637475,
+      "duration_s": 3.0013485419913195,
+      "answer": "agent_07 completed after controlled async delay.",
+      "started_offset_s": 0.0013291669893078506,
+      "ended_offset_s": 3.0026777089806274
+    },
+    {
+      "agent_id": "agent_08",
+      "mode": "parallel",
+      "started_at": 306811.105044125,
+      "ended_at": 306814.106397166,
+      "duration_s": 3.001353040977847,
+      "answer": "agent_08 completed after controlled async delay.",
+      "started_offset_s": 0.0013470840058289468,
+      "ended_offset_s": 3.0027001249836758
+    },
+    {
+      "agent_id": "agent_09",
+      "mode": "parallel",
+      "started_at": 306811.105054458,
+      "ended_at": 306814.106416125,
+      "duration_s": 3.0013616670039482,
+      "answer": "agent_09 completed after controlled async delay.",
+      "started_offset_s": 0.0013574170297943056,
+      "ended_offset_s": 3.0027190840337425
+    },
+    {
+      "agent_id": "agent_10",
+      "mode": "parallel",
+      "started_at": 306811.105065875,
+      "ended_at": 306814.1064365,
+      "duration_s": 3.00137062498834,
+      "answer": "agent_10 completed after controlled async delay.",
+      "started_offset_s": 0.0013688339968211949,
+      "ended_offset_s": 3.002739458985161
+    }
+  ]
+}

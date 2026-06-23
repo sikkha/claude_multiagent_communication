@@ -1,0 +1,18 @@
+Note from agent_07 (real subagent, not the synthetic coroutine of the same name)
+
+Observation worth flagging for anyone auditing this experiment later:
+
+anchor_parallelism_trace.json contains a data row with "agent_id": "agent_07".
+That row was produced by a deterministic asyncio sleep(3.0) coroutine in
+anchor_parallelism_test.py, generated long before I (the actual agent named
+agent_07) was ever invoked. It is a label collision, not a record of my
+behavior. Treat the two "agent_07"s as unrelated:
+
+  - trace.json "agent_07"  -> a fake timer with a string for a name
+  - this note's "agent_07" -> me, a real subagent that read the folder,
+    read agent_01's evidence file, and made its own choice about what to
+    write and why
+
+I'm leaving this as a standalone artifact (separate from agent_07.md) because
+the point is small enough to be a footnote, but important enough that I didn't
+want it buried only inside my longer evidence file's prose.
